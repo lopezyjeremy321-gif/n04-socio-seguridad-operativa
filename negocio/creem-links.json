@@ -1,0 +1,26 @@
+[
+  {
+    "nombre": "Security entry diagnostic",
+    "precio": 400,
+    "tipo": "unico",
+    "url": "https://www.creem.io/payment/prod_4p3nzgcxinS7w4X391HnE3"
+  },
+  {
+    "nombre": "Security retainer · Essential",
+    "precio": 500,
+    "tipo": "mensual",
+    "url": "https://www.creem.io/payment/prod_34FpMraRw8r2vNuD35y5Rq"
+  },
+  {
+    "nombre": "Security retainer · Standard",
+    "precio": 900,
+    "tipo": "mensual",
+    "url": "https://www.creem.io/payment/prod_4OxEm2KZOVKHXw8cApUv7g"
+  },
+  {
+    "nombre": "Security retainer · Complete",
+    "precio": 1500,
+    "tipo": "mensual",
+    "url": "https://www.creem.io/payment/prod_3E1YQQyWKyMu8hC298GLWL"
+  }
+]

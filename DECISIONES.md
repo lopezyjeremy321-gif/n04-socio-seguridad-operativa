@@ -11,3 +11,17 @@
 | 2026-12-02 | Fuentes: Young Serif 400, Hanken Grotesk 400/700, DM Mono 400 (OFL-1.1, Fontsource 5.3 vía jsDelivr). | Combinación no usada en otros proyectos; permiso de descargas abiertas (2026-12-02). |
 | 2026-12-02 | Datos del chequeo incrustados como JSON (`<script type="application/json">`) y leídos por `chequeo.js`. | La CSP prohíbe scripts en línea; un bloque JSON no se ejecuta, así que no necesita excepción. |
 | 2026-12-02 | Bug encontrado al revisar la captura: la etiqueta «No» mostraba la lista de exclusiones (dos claves `"no"` en el diccionario). Se renombró y el verificador comprueba ahora las etiquetas. | axe no lo detecta: el texto era «accesible», solo que absurdo. |
+
+## 2026-12-02 · Precios aprobados y Creem
+
+- **Precios aprobados por delegación**: Jeremy delegó la aprobación en el chat el 2026-12-02 («sé tú el juez»). Se aprueban los precios ya publicados; se revisan tras el primer cliente real con horas medidas.
+- Productos creados en Creem (merchant of record, tienda Jeiperd, modo live, categoría fiscal «Digital goods or service»). Solo productos de precio fijo; lo que es «desde» o a medida sigue por presupuesto.
+- La página muestra una sección «Contratar / Buy» generada por `scripts/creem.py` a partir de `negocio/creem-links.json`.
+
+| Producto | Precio | Enlace de pago |
+|---|---|---|
+| Security entry diagnostic | US$400 | https://www.creem.io/payment/prod_4p3nzgcxinS7w4X391HnE3 |
+| Security retainer · Essential | US$500/mes | https://www.creem.io/payment/prod_34FpMraRw8r2vNuD35y5Rq |
+| Security retainer · Standard | US$900/mes | https://www.creem.io/payment/prod_4OxEm2KZOVKHXw8cApUv7g |
+| Security retainer · Complete | US$1,500/mes | https://www.creem.io/payment/prod_3E1YQQyWKyMu8hC298GLWL |
+

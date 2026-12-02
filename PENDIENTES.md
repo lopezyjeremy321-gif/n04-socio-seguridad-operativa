@@ -1,8 +1,8 @@
 # PENDIENTES · N4 (lo que necesita a Jeremy)
 
-- [ ] **Aprobar precios** (US$500/900/1.500, diagnóstico US$400 descontable, niveles de Upwork 400/600/900). Son inferencia.
+- [x] **Aprobar precios** (US$500/900/1.500, diagnóstico US$400 descontable, niveles de Upwork 400/600/900). Son inferencia. — **Aprobado por delegación 2026-12-02** (Jeremy delegó la aprobación en el chat el 2026-12-02 («sé tú el juez»)); revisar tras el primer cliente real.
 - [ ] Revisar el contrato EN/ES con un abogado antes del primer cliente.
-- [ ] Crear los productos en Creem (`negocio/CREEM-PRODUCTOS.md`) y pasar los enlaces para añadirlos a la página.
+- [x] Crear los productos en Creem (`negocio/CREEM-PRODUCTOS.md`) y pasar los enlaces para añadirlos a la página. — **Hecho 2026-12-02**: 4 productos en Creem (modo live), botones en la sección «Contratar / Buy» de la página (`negocio/creem-links.json`).
 - [ ] Hacer las **10 entrevistas de validación** (`negocio/ENTREVISTAS.md`) con negocios latinos de FL/TX/NY que acepten; anotar en `CRM.csv`.
 - [ ] Aprobar los mensajes de upsell (N1/N2), corredores y MSPs (`negocio/MENSAJES.md`). Nada se envía sin su OK.
 - [ ] Publicar los textos de Upwork/Contra (sin comprar Connects).
