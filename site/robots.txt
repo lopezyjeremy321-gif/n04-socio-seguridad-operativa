@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://n04-socio-seguridad-operativa.vercel.app/sitemap.xml

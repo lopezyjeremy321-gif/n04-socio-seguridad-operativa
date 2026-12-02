@@ -1,0 +1,39 @@
+{
+ "axe": {
+  "/security-retainer/ light": [],
+  "/es/socio-seguridad/ light": [],
+  "/security-retainer/ dark": [],
+  "/es/socio-seguridad/ dark": []
+ },
+ "movil_sin_scroll_horizontal /security-retainer/": true,
+ "movil_sin_scroll_horizontal /es/socio-seguridad/": true,
+ "chequeo": {
+  "en": {
+   "titulo": "Your score: 55 of 100",
+   "riesgos": 3,
+   "texto": "Your score: 55 of 100\n\nStart here:\n\nWithout MFA on every account, one stolen password is enough. In 2024 the City of Hamilton's insurer denied about CA$5 million in claims because incomplete MFA was the root cause of its ransomware attack.\nA backup that has never been restored is a hope, not a plan. Ransomware appeared in 88% of small-business breaches in the 2025 Verizon DBIR. (You weren't sure: that's worth checking.)\nFake “new bank details” emails (BEC) are the most common fraud: Coalition counts BEC and funds-transfer fraud as 58% of incidents.\n\nSuggested plan: Standard, US$900 a month.\n\nThe first step is the entry diagnostic (US$400), which checks all of this with your real accounts, read-only."
+  },
+  "es": {
+   "titulo": "Su puntuación: 55 de 100",
+   "riesgos": 3,
+   "texto": "Su puntuación: 55 de 100\n\nEmpiece por aquí:\n\nSin MFA en todas las cuentas, basta una contraseña robada. En 2024 la aseguradora de la ciudad de Hamilton (Canadá) negó unos 5 millones de dólares canadienses porque la falta de MFA completo fue la causa raíz de su ransomware.\nUna copia que nunca se ha restaurado es una esperanza, no un plan. El ransomware apareció en el 88 % de las brechas de pymes del DBIR 2025 de Verizon. (No lo sabía: vale la pena comprobarlo.)\nEl correo falso de «nuevos datos bancarios» (BEC) es el fraude más común: Coalition cuenta el BEC y el fraude de transferencias como el 58 % de los incidentes.\n\nPlan sugerido: Estándar, US$900 al mes.\n\nEl primer paso es el diagnóstico de entrada (US$400), que comprueba todo esto con sus cuentas reales, en solo lectura."
+  }
+ },
+ "meses_en_calendario": 12,
+ "etiquetas": [
+  "No",
+  "No sé",
+  "Sí"
+ ],
+ "archivos": {
+  "/plantillas/INFORME-MENSUAL.md": true,
+  "/plantillas/POLITICAS.md": true,
+  "/plantillas/PLAN-INCIDENTES.md": true,
+  "/plantillas/REGISTRO-RESTAURACION.csv": true,
+  "/plantillas/GUIA-VERIFICACION-PAGOS.md": true,
+  "/resumen-en.pdf": true,
+  "/resumen-es.pdf": true
+ },
+ "errores_js": [],
+ "axe_total": 0
+}

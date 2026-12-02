@@ -1,0 +1,29 @@
+{
+ "fecha": "2026-12-02",
+ "chequeo_caso": {
+  "respuestas": "MFA no, copias no sé, pagos no, resto sí; 18 usuarios",
+  "titulo_es": "Su puntuación: 55 de 100",
+  "riesgos_mostrados": 3
+ },
+ "axe_violaciones_total": 0,
+ "paginas_x_modos": 4,
+ "errores_js": 0,
+ "movil_sin_scroll_horizontal": true,
+ "pruebas": {
+  "ejecutadas": 7,
+  "ok": true,
+  "saltadas": 0
+ },
+ "criterios": {
+  "chequeo_puntua_y_ordena": true,
+  "chequeo_sugiere_plan_correcto": true,
+  "chequeo_avisa_no_se": true,
+  "calendario_12_meses": true,
+  "etiquetas_si_no_nose": true,
+  "plantillas_y_pdf_servidos": true,
+  "axe_0": true,
+  "movil_ok": true,
+  "sin_errores_js": true,
+  "pruebas_ok": true
+ }
+}
