@@ -1,0 +1,13 @@
+# IT security retainer for small firms from US$500/mo
+
+> Monthly IT security for 5–50 person US firms: MFA, tested backups, DMARC, Microsoft 365 or Google reviews and an incident plan, in English or Spanish.
+
+## Pages
+- [IT security retainer for small firms from US$500/mo](https://n04-socio-seguridad-operativa.vercel.app/security-retainer/): Monthly IT security for 5–50 person US firms: MFA, tested backups, DMARC, Microsoft 365 or Google reviews and an incident plan, in English or Spanish.
+- [Seguridad informática mensual para pymes, desde US$500](https://n04-socio-seguridad-operativa.vercel.app/es/socio-seguridad/): Seguridad informática con cuota fija para firmas de 5 a 50 personas en EE. UU.: MFA, copias, DMARC, revisión de Microsoft 365 y plan de incidentes.
+
+## About
+- Built and operated by Jeiperd Solutions (Jeremy López, Dominican Republic). All services and case studies: https://jeiperd-servicios.vercel.app/all-services/
+- Contact: jeremy@jeiperdservices.com
+
+<!-- generado por scripts/seo.py -->
