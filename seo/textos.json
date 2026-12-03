@@ -1,0 +1,18 @@
+{
+  "/security-retainer/": {
+    "title": "IT security retainer for small firms from US$500/mo",
+    "description": "Monthly IT security for 5–50 person US firms: MFA, tested backups, DMARC, Microsoft 365 or Google reviews and an incident plan, in English or Spanish."
+  },
+  "/es/socio-seguridad/": {
+    "title": "Seguridad informática mensual para pymes, desde US$500",
+    "description": "Seguridad informática con cuota fija para firmas de 5 a 50 personas en EE. UU.: MFA, copias, DMARC, revisión de Microsoft 365 y plan de incidentes."
+  },
+  "/": {
+    "title": "IT security retainer for small firms from US$500/mo",
+    "description": "Monthly IT security for 5–50 person US firms: MFA, tested backups, DMARC, Microsoft 365 or Google reviews and an incident plan, in English or Spanish."
+  },
+  "/es/": {
+    "title": "Seguridad informática mensual para pymes, desde US$500",
+    "description": "Seguridad informática con cuota fija para firmas de 5 a 50 personas en EE. UU.: MFA, copias, DMARC, revisión de Microsoft 365 y plan de incidentes."
+  }
+}
