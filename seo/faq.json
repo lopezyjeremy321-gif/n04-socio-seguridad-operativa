@@ -1,18 +1,406 @@
 {
   "/": [
-    {"q": "How much does a monthly IT security retainer cost for a 10-person office?", "a": "The Essential plan is US$500 per month for up to 10 users. Standard is US$900 per month for up to 25 users, and Complete is US$1,500 per month for up to 50 users."},
-    {"q": "How much does the entry security diagnostic cost and how long does it take?", "a": "US$400 at a fixed price, in about two weeks. It includes a passive external scan, a read-only Microsoft 365 or Google review, backup and payment-process questions, and a prioritized plan in plain language."},
-    {"q": "Is the US$400 security diagnostic credited if I then sign up for a monthly plan?", "a": "Yes. If you start a retainer within 30 days, the US$400 is credited to the first month."},
-    {"q": "What is included in the Essential security plan for a small firm?", "a": "Up to 10 users, a quarterly passive external scan, managed DMARC, a quarterly Microsoft 365 or Google review, a quarterly restore test and a monthly report. Questions are answered within 1 business day."},
-    {"q": "Does the small-business security retainer include 24/7 monitoring?", "a": "No. One person can't honestly offer 24/7 monitoring or on-call, so questions are answered within 1 business day."},
-    {"q": "Can I get security explained in Spanish but with English documents for my cyber insurer?", "a": "Yes. That is one of the cases the retainer is built for: security explained in Spanish, with English documents for the insurer. The Standard plan adds policies in both languages and help with the cyber-insurance questionnaire."}
+    {
+      "q": "How much does a monthly IT security retainer cost for a 10-person office?",
+      "a": "The Essential plan is US$500 per month for up to 10 users. Standard is US$900 per month for up to 25 users, and Complete is US$1,500 per month for up to 50 users."
+    },
+    {
+      "q": "How much does the entry security diagnostic cost and how long does it take?",
+      "a": "US$400 at a fixed price, in about two weeks. It includes a passive external scan, a read-only Microsoft 365 or Google review, backup and payment-process questions, and a prioritized plan in plain language."
+    },
+    {
+      "q": "Is the US$400 security diagnostic credited if I then sign up for a monthly plan?",
+      "a": "Yes. If you start a retainer within 30 days, the US$400 is credited to the first month."
+    },
+    {
+      "q": "What is included in the Essential security plan for a small firm?",
+      "a": "Up to 10 users, a quarterly passive external scan, managed DMARC, a quarterly Microsoft 365 or Google review, a quarterly restore test and a monthly report. Questions are answered within 1 business day."
+    },
+    {
+      "q": "Does the small-business security retainer include 24/7 monitoring?",
+      "a": "No. One person can't honestly offer 24/7 monitoring or on-call, so questions are answered within 1 business day."
+    },
+    {
+      "q": "Can I get security explained in Spanish but with English documents for my cyber insurer?",
+      "a": "Yes. That is one of the cases the retainer is built for: security explained in Spanish, with English documents for the insurer. The Standard plan adds policies in both languages and help with the cyber-insurance questionnaire."
+    },
+    {
+      "q": "How much does IT security cost per month for a 20-person firm?",
+      "a": "A firm of 11 to 25 users fits the Standard plan at US$900 per month. It includes everything in Essential plus bilingual policies, help with the insurance questionnaire, an annual tabletop and an anti-BEC payment guide."
+    },
+    {
+      "q": "What does the Complete security plan add for a firm of up to 50 people?",
+      "a": "Complete is US$1,500 per month for up to 50 users. On top of Standard, the external scan and the Microsoft 365 or Google review become monthly, and the team gets two short phishing-awareness sessions a year in English and Spanish."
+    },
+    {
+      "q": "Is this security retainer a fit for a firm with more than 50 employees?",
+      "a": "The plans go up to 50 users, and the service is built for firms of about 5 to 50 people. Anything beyond the listed plans is quoted separately."
+    },
+    {
+      "q": "What actually arrives each month in a year of security work?",
+      "a": "A fixed calendar: MFA and DMARC at p=none in January, policies in February, restore tests and external scans each quarter, DMARC to p=reject in May, an incident plan in July, an access review in August, phishing awareness in October and a tabletop in November."
+    },
+    {
+      "q": "What is in the monthly security report I get on the retainer?",
+      "a": "A one-sentence summary, a status table for MFA, backups, DMARC, devices, admins, leavers and external surface, what I did, what I need from you, next month's deliverable and any near misses. The template is linked on the page."
+    },
+    {
+      "q": "What does the 2-minute security check on the page tell me?",
+      "a": "Ten yes or no questions give a weighted score, the three risks to tackle first in plain language and a suggested plan for your number of users. It runs in your browser, sends nothing and is a conversation starter, not an audit."
+    },
+    {
+      "q": "What happens if I answer not sure to several questions in the security check?",
+      "a": "The result flags it, because not knowing whether backups restore or MFA is on is a finding in itself. Those points get confirmed in the entry diagnostic."
+    },
+    {
+      "q": "What do you need from us before the US$400 entry diagnostic starts?",
+      "a": "Written authorization listing domains, the Microsoft 365 or Google tenant, accounts and dates; a named read-only account with MFA; and one contact person with 45 minutes for the interview."
+    },
+    {
+      "q": "What exactly do I receive at the end of the security diagnostic?",
+      "a": "A plain-language report in English or Spanish with a traffic light per control, the first five fixes in order, who does them and how long they take, and which monthly plan fits, if any. A 30-minute call walks through it."
+    },
+    {
+      "q": "Does the entry diagnostic fix the problems it finds?",
+      "a": "No. Fixes are quoted separately or go into the monthly plan. The diagnostic also leaves out active or port scans, code review and response to an incident in progress."
+    },
+    {
+      "q": "Can I use the diagnostic plan without signing up for the monthly retainer?",
+      "a": "Yes. The prioritized plan is written so you or your IT provider can carry it out with or without the monthly plan."
+    },
+    {
+      "q": "When does the 10 business days for the diagnostic report start counting?",
+      "a": "From the day the agreed access arrives. Delays in authorization or accounts move the date, which is why the page speaks of about two weeks."
+    },
+    {
+      "q": "What does a passive external scan of my domain look at?",
+      "a": "Public information only: subdomains in Certificate Transparency logs, SPF, DKIM and DMARC, browser protection headers, dangling DNS records and visible software matched against CISA KEV. No port scans without separate written authorization."
+    },
+    {
+      "q": "What is a dangling DNS record and why is it a risk for a small business?",
+      "a": "It is a DNS entry that still points to a service you no longer use, such as an old hosting or cloud app. If someone else claims that service, they can serve content on your subdomain."
+    },
+    {
+      "q": "Does the retainer work with Google Workspace or only Microsoft 365?",
+      "a": "Both. Each plan includes a Microsoft 365 or Google review, done read-only with a named account and MFA."
+    },
+    {
+      "q": "What does managed DMARC mean in a small-business security plan?",
+      "a": "Your domain's DMARC is set up and watched as part of the plan: it starts at p=none in month one and moves to p=reject in May, once legitimate senders are aligned, so others can't easily send mail pretending to be you."
+    },
+    {
+      "q": "Why test restoring a backup if the backup software says it worked?",
+      "a": "A green status only says a copy was written, not that you can get your files back on a bad day. A quarterly restore test opens real data and logs how long it took and whether the copy was out of ransomware's reach."
+    },
+    {
+      "q": "What does a backup out of ransomware's reach mean?",
+      "a": "A copy that ransomware on your network cannot encrypt or delete, usually because it is disconnected or immutable. The policy template asks for one and for a restore every quarter."
+    },
+    {
+      "q": "How do I stop a fake supplier email from changing our bank details?",
+      "a": "Apply one rule: no bank-detail change without a call to a number you already had, never the one in the message. Standard and Complete include a one-page payment-verification guide with red flags and a call log."
+    },
+    {
+      "q": "What is business email compromise and what are the warning signs?",
+      "a": "BEC is fraud where someone poses as a boss or supplier by email to redirect a payment. Typical signs are a new bank account, urgency or secrecy, gift-card requests and a sender domain one letter off."
+    },
+    {
+      "q": "What should we do if a wire transfer already went to a scammer?",
+      "a": "Call your bank right away to request a recall, then your insurer, then follow the incident plan; every hour counts. This is general guidance, not legal advice."
+    },
+    {
+      "q": "What goes in a one-page incident plan for a small office?",
+      "a": "Who to call in order, starting with the insurer's hotline, what to do in the first 60 minutes, who notifies clients or authorities, and where backups, the policy and the break-glass password are. It is rehearsed in the annual tabletop."
+    },
+    {
+      "q": "Should we turn off a computer that we think has ransomware?",
+      "a": "The incident plan template says not to power it off but to disconnect it from the network, cable and wifi, and not to delete anything or pay a ransom. Then call your insurer and follow their instructions."
+    },
+    {
+      "q": "What is an annual tabletop exercise and how long does it take?",
+      "a": "It is a guided video call where your team walks through a realistic incident using your own plan, to find gaps before a real one. It is included once a year from the Standard plan."
+    },
+    {
+      "q": "Do the security policies come in English and Spanish?",
+      "a": "Yes, from the Standard plan. They are short on purpose, cover accounts, admins, onboarding and offboarding, devices, payments, email, backups, incidents, personal data and AI use, and are reviewed every 12 months."
+    },
+    {
+      "q": "Do the policies say anything about staff pasting client data into AI tools?",
+      "a": "Yes. The template includes a rule that client data, passwords and internal documents are not pasted into AI tools the firm has not approved."
+    },
+    {
+      "q": "How can you help us with the cyber-insurance questionnaire?",
+      "a": "From the Standard plan I help answer the insurer's questionnaire based on what is actually in place, and by June of the first year it is ready. Insurance advice itself is not included."
+    },
+    {
+      "q": "Why do insurers care so much about MFA on every email account?",
+      "a": "Many cyber policies ask about MFA because stolen passwords are a common way in. If the questionnaire says MFA is on and it isn't everywhere, a claim can be disputed, so the plan turns it on for everyone in month one."
+    },
+    {
+      "q": "What is the August access review and why does it matter?",
+      "a": "It checks who still has access to what: former staff, old vendors and extra admin rights. The policy template asks for access to be removed the same day someone leaves."
+    },
+    {
+      "q": "Why should admins have a separate admin account?",
+      "a": "If the account someone uses for daily email gets phished, a separate admin account keeps the attacker from getting admin rights too. The policy template limits admins to two people at most."
+    },
+    {
+      "q": "Is phishing training included in every security plan?",
+      "a": "The two short phishing-awareness sessions a year, in English and Spanish, are part of the Complete plan. The yearly calendar marks October for phishing awareness; what each plan covers is set in the contract annex."
+    },
+    {
+      "q": "What hours do you answer security questions and what is the response time?",
+      "a": "Monday to Friday, 08:00 to 18:00 Santo Domingo time (UTC-4). Questions are answered within 1 business day."
+    },
+    {
+      "q": "Do you do forensic investigation if we have a breach?",
+      "a": "No. Forensic incident response is not included. I help you follow your plan, preserve evidence and call the right people, such as your insurer's hotline or an incident response firm."
+    },
+    {
+      "q": "Are hardware, software licenses or on-site visits included in the plan?",
+      "a": "No. The contract excludes hardware and licenses, on-site work and legal, regulatory or insurance advice. The work is remote."
+    },
+    {
+      "q": "Who makes the changes in our systems, you or our IT provider?",
+      "a": "Changes are agreed in writing first and, where possible, done by you or your IT provider with my guidance. You stay responsible for your systems and your compliance decisions."
+    },
+    {
+      "q": "How are passwords shared with you during the retainer?",
+      "a": "Only through your own password manager, never by email or chat. Accounts are named, use MFA and are read-only by default."
+    },
+    {
+      "q": "How do you keep our company data confidential?",
+      "a": "Non-public information stays confidential during the contract and for 3 years after, with no limit for credentials and personal data. Working copies are deleted within 30 days after each task."
+    },
+    {
+      "q": "Is there a long-term contract, or can we cancel the security retainer?",
+      "a": "It is month to month. Either side can end it with 30 days' written notice, and you receive the latest reports and documents when it ends."
+    },
+    {
+      "q": "How is the monthly security plan paid?",
+      "a": "Monthly in advance through Creem's secure checkout; Creem is the merchant of record and handles tax and invoices. Payments more than 15 days late may pause the service."
+    },
+    {
+      "q": "Can you promise we won't get hacked if we sign up?",
+      "a": "No. Security work lowers risk but cannot make an incident impossible, and reports describe findings at a point in time. That is said plainly in the contract."
+    },
+    {
+      "q": "Why don't you sell the security retainer to new clients directly?",
+      "a": "Because it needs access and trust. It is offered to past DMARC or accessibility clients and to firms referred by their MSP or insurance broker; new firms start with the entry diagnostic."
+    },
+    {
+      "q": "I run a Latino-owned business in the US; can the whole service be in Spanish?",
+      "a": "Yes. Explanations, calls and reports can be in Spanish, while documents your insurer or partners need can be in English."
+    },
+    {
+      "q": "Is an operational security retainer better than buying a security tool?",
+      "a": "They solve different things: a tool adds a control, while the retainer makes sure the basic controls are set, tested and documented every month. Many small firms already own tools nobody reviews."
+    },
+    {
+      "q": "How do I book a first call about the security retainer?",
+      "a": "Book a 15-minute slot from the page or email jeremy@jeiperdservices.com. Taking the 2-minute check first gives us something concrete to talk about."
+    }
   ],
   "/es/": [
-    {"q": "¿Cuánto cuesta al mes un servicio de seguridad informática para una oficina de 10 personas?", "a": "El plan Esencial cuesta US$500 al mes hasta 10 usuarios. Estándar cuesta US$900 al mes hasta 25 usuarios, y Completo, US$1.500 al mes hasta 50 usuarios."},
-    {"q": "¿Cuánto cuesta el diagnóstico de seguridad de entrada y cuánto tarda?", "a": "US$400 a precio fijo, en unas dos semanas. Incluye un escaneo externo pasivo, una revisión de Microsoft 365 o Google en solo lectura, preguntas sobre copias y pagos, y un plan priorizado en lenguaje claro."},
-    {"q": "¿Se descuentan los US$400 del diagnóstico si después contrato un plan mensual?", "a": "Sí. Si empieza un plan mensual en los 30 días siguientes, los US$400 se descuentan del primer mes."},
-    {"q": "¿Qué incluye el plan de seguridad Esencial para un negocio pequeño?", "a": "Hasta 10 usuarios, un escaneo externo pasivo trimestral, DMARC gestionado, una revisión trimestral de Microsoft 365 o Google, una prueba de restauración trimestral y un informe mensual. Las consultas se responden en 1 día hábil."},
-    {"q": "¿El servicio de seguridad para pymes incluye monitoreo 24/7?", "a": "No. Una persona no puede ofrecer con honestidad monitoreo ni guardia 24/7, así que las consultas se responden en 1 día hábil."},
-    {"q": "¿Puedo recibir la seguridad explicada en español y los documentos en inglés para mi aseguradora?", "a": "Sí. Es uno de los casos para los que está pensado el servicio: la seguridad explicada en español y los documentos en inglés para la aseguradora. El plan Estándar añade políticas en los dos idiomas y ayuda con el cuestionario del seguro cibernético."}
+    {
+      "q": "¿Cuánto cuesta al mes un servicio de seguridad informática para una oficina de 10 personas?",
+      "a": "El plan Esencial cuesta US$500 al mes hasta 10 usuarios. Estándar cuesta US$900 al mes hasta 25 usuarios, y Completo, US$1.500 al mes hasta 50 usuarios."
+    },
+    {
+      "q": "¿Cuánto cuesta el diagnóstico de seguridad de entrada y cuánto tarda?",
+      "a": "US$400 a precio fijo, en unas dos semanas. Incluye un escaneo externo pasivo, una revisión de Microsoft 365 o Google en solo lectura, preguntas sobre copias y pagos, y un plan priorizado en lenguaje claro."
+    },
+    {
+      "q": "¿Se descuentan los US$400 del diagnóstico si después contrato un plan mensual?",
+      "a": "Sí. Si empieza un plan mensual en los 30 días siguientes, los US$400 se descuentan del primer mes."
+    },
+    {
+      "q": "¿Qué incluye el plan de seguridad Esencial para un negocio pequeño?",
+      "a": "Hasta 10 usuarios, un escaneo externo pasivo trimestral, DMARC gestionado, una revisión trimestral de Microsoft 365 o Google, una prueba de restauración trimestral y un informe mensual. Las consultas se responden en 1 día hábil."
+    },
+    {
+      "q": "¿El servicio de seguridad para pymes incluye monitoreo 24/7?",
+      "a": "No. Una persona no puede ofrecer con honestidad monitoreo ni guardia 24/7, así que las consultas se responden en 1 día hábil."
+    },
+    {
+      "q": "¿Puedo recibir la seguridad explicada en español y los documentos en inglés para mi aseguradora?",
+      "a": "Sí. Es uno de los casos para los que está pensado el servicio: la seguridad explicada en español y los documentos en inglés para la aseguradora. El plan Estándar añade políticas en los dos idiomas y ayuda con el cuestionario del seguro cibernético."
+    },
+    {
+      "q": "¿Cuánto cuesta al mes la seguridad informática para una empresa de 20 personas?",
+      "a": "Una firma de 11 a 25 usuarios entra en el plan Estándar, de US$900 al mes. Incluye todo lo de Esencial más políticas bilingües, ayuda con el cuestionario del seguro, un simulacro anual y una guía de pagos contra el fraude BEC."
+    },
+    {
+      "q": "¿Qué añade el plan de seguridad Completo para una firma de hasta 50 personas?",
+      "a": "Completo cuesta US$1.500 al mes hasta 50 usuarios. Sobre Estándar, el escaneo externo y la revisión de Microsoft 365 o Google pasan a ser mensuales, y el equipo recibe dos sesiones cortas de concienciación sobre phishing al año, en español e inglés."
+    },
+    {
+      "q": "¿Este servicio de seguridad mensual sirve para una empresa de más de 50 empleados?",
+      "a": "Los planes llegan hasta 50 usuarios, y el servicio está pensado para firmas de unas 5 a 50 personas. Lo que se salga de los planes listados se presupuesta aparte."
+    },
+    {
+      "q": "¿Qué llega en concreto cada mes en un año de trabajo de seguridad?",
+      "a": "Un calendario fijo: MFA y DMARC en p=none en enero, políticas en febrero, pruebas de restauración y escaneos externos cada trimestre, DMARC a p=reject en mayo, plan de incidentes en julio, revisión de accesos en agosto, concienciación en octubre y simulacro en noviembre."
+    },
+    {
+      "q": "¿Qué trae el informe mensual de seguridad que recibo con el plan?",
+      "a": "Un resumen en una frase, un semáforo de MFA, copias, DMARC, equipos, administradores, bajas y superficie externa, lo que hice, lo que necesito de ustedes, el entregable del mes siguiente y los casi incidentes. La plantilla está enlazada en la página."
+    },
+    {
+      "q": "¿Qué me dice el chequeo de seguridad de 2 minutos de la página?",
+      "a": "Diez preguntas de sí o no dan una puntuación ponderada, los tres riesgos a atacar primero en lenguaje claro y un plan sugerido según su número de usuarios. Corre en su navegador, no envía nada y sirve para empezar a hablar, no es una auditoría."
+    },
+    {
+      "q": "¿Qué pasa si respondo no sé a varias preguntas del chequeo de seguridad?",
+      "a": "El resultado lo marca, porque no saber si las copias se restauran o si hay MFA ya es un hallazgo. Esos puntos se confirman en el diagnóstico de entrada."
+    },
+    {
+      "q": "¿Qué necesita de nosotros antes de empezar el diagnóstico de entrada de US$400?",
+      "a": "Una autorización escrita con dominios, tenant de Microsoft 365 o Google, cuentas y fechas; una cuenta nominal de solo lectura con MFA; y una persona de contacto con 45 minutos para la entrevista."
+    },
+    {
+      "q": "¿Qué recibo exactamente al final del diagnóstico de seguridad?",
+      "a": "Un informe en lenguaje claro, en español o inglés, con un semáforo por control, los cinco primeros arreglos en orden, quién los hace y cuánto tardan, y qué plan mensual encaja, si alguno. Una llamada de 30 minutos lo repasa."
+    },
+    {
+      "q": "¿El diagnóstico de entrada arregla los problemas que encuentra?",
+      "a": "No. Los arreglos se presupuestan aparte o entran en el plan mensual. El diagnóstico tampoco incluye escaneo activo o de puertos, revisión de código ni respuesta a un incidente en curso."
+    },
+    {
+      "q": "¿Puedo usar el plan del diagnóstico sin contratar el servicio mensual?",
+      "a": "Sí. El plan priorizado está escrito para que usted o su proveedor de TI lo ejecuten con o sin el plan mensual."
+    },
+    {
+      "q": "¿Desde cuándo cuentan los 10 días hábiles del informe del diagnóstico?",
+      "a": "Desde el día en que llegan los accesos acordados. Los retrasos en la autorización o en las cuentas mueven la fecha, por eso la página habla de unas dos semanas."
+    },
+    {
+      "q": "¿Qué mira un escaneo externo pasivo de mi dominio?",
+      "a": "Solo información pública: subdominios en los registros de Certificate Transparency, SPF, DKIM y DMARC, cabeceras de protección del navegador, registros DNS colgados y software visible cruzado con CISA KEV. Sin escaneo de puertos salvo autorización escrita aparte."
+    },
+    {
+      "q": "¿Qué es un registro DNS colgado y por qué es un riesgo para un negocio pequeño?",
+      "a": "Es una entrada de DNS que todavía apunta a un servicio que ya no usa, como un hosting o una app en la nube antiguos. Si otro reclama ese servicio, puede publicar contenido en su subdominio."
+    },
+    {
+      "q": "¿El servicio funciona con Google Workspace o solo con Microsoft 365?",
+      "a": "Con los dos. Cada plan incluye una revisión de Microsoft 365 o de Google, en solo lectura con una cuenta nominal y MFA."
+    },
+    {
+      "q": "¿Qué significa DMARC gestionado en un plan de seguridad para pymes?",
+      "a": "El DMARC de su dominio se configura y se vigila dentro del plan: empieza en p=none el primer mes y pasa a p=reject en mayo, cuando los remitentes legítimos están alineados, para que otros no puedan enviar correo fácilmente haciéndose pasar por usted."
+    },
+    {
+      "q": "¿Para qué probar a restaurar una copia si el programa dice que funcionó?",
+      "a": "Un aviso en verde solo dice que se escribió una copia, no que pueda recuperar sus archivos el día malo. La prueba trimestral abre datos reales y anota cuánto tardó y si la copia estaba fuera del alcance de un ransomware."
+    },
+    {
+      "q": "¿Qué quiere decir una copia fuera del alcance de un ransomware?",
+      "a": "Una copia que un ransomware dentro de su red no puede cifrar ni borrar, normalmente porque está desconectada o es inmutable. La plantilla de políticas pide tener una y restaurarla cada trimestre."
+    },
+    {
+      "q": "¿Cómo evito que un correo falso de un proveedor cambie nuestros datos bancarios?",
+      "a": "Con una regla: ningún cambio de cuenta sin llamar a un número que ya tenía, nunca al que viene en el mensaje. Estándar y Completo incluyen una guía de una página para verificar pagos, con señales de alarma y un registro de llamadas."
+    },
+    {
+      "q": "¿Qué es el fraude BEC por correo y cuáles son las señales de alarma?",
+      "a": "El BEC es un fraude en el que alguien se hace pasar por un jefe o un proveedor por correo para desviar un pago. Señales típicas: una cuenta bancaria nueva, urgencia o secreto, pedir tarjetas regalo y un dominio que cambia una letra."
+    },
+    {
+      "q": "¿Qué hacemos si ya salió una transferencia hacia un estafador?",
+      "a": "Llame de inmediato al banco para pedir la retirada de la transferencia, después a su aseguradora, y siga el plan de incidentes; cada hora cuenta. Es una orientación general, no asesoría legal."
+    },
+    {
+      "q": "¿Qué lleva un plan de incidentes de una página para una oficina pequeña?",
+      "a": "A quién llamar y en qué orden, empezando por la línea de la aseguradora, qué hacer en los primeros 60 minutos, quién avisa a clientes o autoridades, y dónde están las copias, la póliza y la contraseña de emergencia. Se ensaya en el simulacro anual."
+    },
+    {
+      "q": "¿Debemos apagar un equipo que creemos que tiene ransomware?",
+      "a": "La plantilla del plan de incidentes dice que no se apague, sino que se desconecte de la red, cable y wifi, sin borrar nada ni pagar ningún rescate. Después llame a la aseguradora y siga sus indicaciones."
+    },
+    {
+      "q": "¿Qué es el simulacro anual de mesa y cómo se hace?",
+      "a": "Es una videollamada guiada en la que su equipo recorre un incidente realista con su propio plan, para encontrar huecos antes de uno real. Está incluido una vez al año desde el plan Estándar."
+    },
+    {
+      "q": "¿Las políticas de seguridad vienen en español e inglés?",
+      "a": "Sí, desde el plan Estándar. Son cortas a propósito, cubren cuentas, administradores, altas y bajas, equipos, pagos, correo, copias, incidentes, datos personales y uso de IA, y se revisan cada 12 meses."
+    },
+    {
+      "q": "¿Las políticas dicen algo sobre pegar datos de clientes en herramientas de IA?",
+      "a": "Sí. La plantilla incluye una regla: no se pegan datos de clientes, contraseñas ni documentos internos en herramientas de IA que la empresa no haya aprobado."
+    },
+    {
+      "q": "¿Cómo nos ayuda con el cuestionario del seguro cibernético?",
+      "a": "Desde el plan Estándar le ayudo a contestar el cuestionario de la aseguradora según lo que de verdad está implementado, y en junio del primer año queda listo. La asesoría de seguros en sí no está incluida."
+    },
+    {
+      "q": "¿Por qué a las aseguradoras les importa tanto el MFA en todas las cuentas de correo?",
+      "a": "Muchas pólizas preguntan por MFA porque las contraseñas robadas son una vía de entrada común. Si el cuestionario dice que hay MFA y no está en todas partes, un reclamo puede discutirse, por eso el plan lo activa para todos el primer mes."
+    },
+    {
+      "q": "¿Qué es la revisión de accesos de agosto y por qué importa?",
+      "a": "Revisa quién sigue teniendo acceso a qué: exempleados, proveedores antiguos y permisos de administrador de más. La plantilla de políticas pide retirar los accesos el mismo día que alguien se va."
+    },
+    {
+      "q": "¿Por qué los administradores deben tener una cuenta de administrador aparte?",
+      "a": "Si roban por phishing la cuenta que alguien usa para el correo diario, una cuenta de administrador separada evita que el atacante también tenga esos permisos. La plantilla de políticas limita los administradores a dos personas como máximo."
+    },
+    {
+      "q": "¿La formación contra phishing está incluida en todos los planes de seguridad?",
+      "a": "Las dos sesiones cortas al año de concienciación sobre phishing, en español e inglés, son parte del plan Completo. El calendario anual marca octubre para la concienciación; lo que cubre cada plan se fija en el anexo del contrato."
+    },
+    {
+      "q": "¿En qué horario responde consultas de seguridad y en cuánto tiempo?",
+      "a": "De lunes a viernes, de 08:00 a 18:00 hora de Santo Domingo (UTC-4). Las consultas se responden en 1 día hábil."
+    },
+    {
+      "q": "¿Hace investigación forense si sufrimos una brecha?",
+      "a": "No. La respuesta forense a incidentes no está incluida. Le ayudo a seguir su plan, conservar evidencias y llamar a quien corresponde, como la línea de su aseguradora o una firma de respuesta a incidentes."
+    },
+    {
+      "q": "¿El plan incluye hardware, licencias de software o visitas presenciales?",
+      "a": "No. El contrato excluye hardware y licencias, trabajo presencial y asesoría legal, regulatoria o de seguros. El trabajo es remoto."
+    },
+    {
+      "q": "¿Quién hace los cambios en nuestros sistemas, usted o nuestro proveedor de TI?",
+      "a": "Los cambios se acuerdan antes por escrito y, cuando se puede, los hace usted o su proveedor de TI con mi guía. Usted sigue siendo responsable de sus sistemas y de sus decisiones de cumplimiento."
+    },
+    {
+      "q": "¿Cómo se le comparten las contraseñas durante el servicio?",
+      "a": "Solo por su propio gestor de contraseñas, nunca por correo ni chat. Las cuentas son nominales, usan MFA y son de solo lectura por defecto."
+    },
+    {
+      "q": "¿Cómo mantiene confidenciales los datos de nuestra empresa?",
+      "a": "La información no pública se guarda en confidencialidad durante el contrato y 3 años después, sin límite para credenciales y datos personales. Las copias de trabajo se borran en los 30 días siguientes a cada tarea."
+    },
+    {
+      "q": "¿Hay un contrato de permanencia o se puede cancelar el servicio mensual?",
+      "a": "Es mes a mes. Cualquiera de las partes puede terminarlo con 30 días de aviso por escrito, y al terminar recibe los últimos informes y documentos."
+    },
+    {
+      "q": "¿Cómo se paga el plan mensual de seguridad?",
+      "a": "Mes a mes por adelantado, con el pago seguro de Creem; Creem es el comercio registrado y se ocupa de impuestos y facturas. Un retraso de más de 15 días puede pausar el servicio."
+    },
+    {
+      "q": "¿Puede prometer que no nos van a hackear si contratamos?",
+      "a": "No. El trabajo de seguridad baja el riesgo, pero no puede hacer imposible un incidente, y los informes describen hallazgos en una fecha concreta. Así lo dice el contrato con claridad."
+    },
+    {
+      "q": "¿Por qué no vende el servicio mensual de seguridad directamente a clientes nuevos?",
+      "a": "Porque necesita accesos y confianza. Se ofrece a clientes que ya hicieron su proyecto de DMARC o accesibilidad y a firmas que llegan por su MSP o corredor de seguros; las nuevas empiezan con el diagnóstico de entrada."
+    },
+    {
+      "q": "Tengo un negocio latino en EE. UU.; ¿puede ser todo el servicio en español?",
+      "a": "Sí. Las explicaciones, las llamadas y los informes pueden ir en español, y los documentos que pidan su aseguradora o sus socios, en inglés."
+    },
+    {
+      "q": "¿Conviene más un servicio mensual de seguridad que comprar una herramienta de seguridad?",
+      "a": "Resuelven cosas distintas: una herramienta añade un control, y el servicio se asegura de que los controles básicos estén puestos, probados y documentados cada mes. Muchas firmas pequeñas ya tienen herramientas que nadie revisa."
+    },
+    {
+      "q": "¿Cómo agendo una primera llamada sobre el servicio de seguridad?",
+      "a": "Agende 15 minutos desde la página o escriba a jeremy@jeiperdservices.com. Hacer antes el chequeo de 2 minutos nos da algo concreto de qué hablar."
+    }
   ]
 }
