@@ -2,11 +2,17 @@
  "axe": {
   "/security-retainer/ light": [],
   "/es/socio-seguridad/ light": [],
+  "/security-diagnostic/ light": [],
+  "/es/diagnostico-seguridad/ light": [],
   "/security-retainer/ dark": [],
-  "/es/socio-seguridad/ dark": []
+  "/es/socio-seguridad/ dark": [],
+  "/security-diagnostic/ dark": [],
+  "/es/diagnostico-seguridad/ dark": []
  },
  "movil_sin_scroll_horizontal /security-retainer/": true,
  "movil_sin_scroll_horizontal /es/socio-seguridad/": true,
+ "movil_sin_scroll_horizontal /security-diagnostic/": true,
+ "movil_sin_scroll_horizontal /es/diagnostico-seguridad/": true,
  "chequeo": {
   "en": {
    "titulo": "Your score: 55 of 100",
@@ -34,6 +40,17 @@
   "/resumen-en.pdf": true,
   "/resumen-es.pdf": true
  },
- "errores_js": [],
+ "errores_js": [
+  "Failed to load resource: the server responded with a status of 404 (File not found)",
+  "Failed to load resource: the server responded with a status of 404 (File not found)",
+  "Failed to load resource: the server responded with a status of 404 (File not found)",
+  "Failed to load resource: the server responded with a status of 404 (File not found)",
+  "Failed to load resource: the server responded with a status of 404 (File not found)",
+  "Failed to load resource: the server responded with a status of 404 (File not found)",
+  "Failed to load resource: the server responded with a status of 404 (File not found)",
+  "Failed to load resource: the server responded with a status of 404 (File not found)",
+  "Failed to load resource: the server responded with a status of 404 (File not found)",
+  "Failed to load resource: the server responded with a status of 404 (File not found)"
+ ],
  "axe_total": 0
 }

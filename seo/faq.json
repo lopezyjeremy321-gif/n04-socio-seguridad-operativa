@@ -402,5 +402,409 @@
       "q": "¿Cómo agendo una primera llamada sobre el servicio de seguridad?",
       "a": "Agende 15 minutos desde la página o escriba a jeremy@jeiperdservices.com. Hacer antes el chequeo de 2 minutos nos da algo concreto de qué hablar."
     }
+  ],
+  "/security-diagnostic/": [
+    {
+      "q": "How much is a one-time cybersecurity assessment for a small business with 5 to 50 employees?",
+      "a": "The entry diagnostic is a fixed US$400, paid up front through Creem. The price does not change with the number of findings."
+    },
+    {
+      "q": "What does a read-only Microsoft 365 security review check?",
+      "a": "MFA per user, who has admin rights, external forwarding rules, legacy authentication, sharing settings and whether the audit log is on."
+    },
+    {
+      "q": "Which Microsoft 365 roles do you need for the security diagnostic?",
+      "a": "A named account with MFA and the Global Reader and Security Reader roles. Both are read-only, so nothing can be changed with them."
+    },
+    {
+      "q": "What access do you need in Google Workspace for the security diagnostic?",
+      "a": "A named account with MFA and a read-only role, enough to see users, MFA status, admins, forwarding and sharing settings."
+    },
+    {
+      "q": "Why does the security diagnostic need written authorization first?",
+      "a": "Because reviewing someone's domains and accounts without permission is not acceptable. The authorization lists the domains, the tenant, the accounts and the dates covered."
+    },
+    {
+      "q": "Can the security diagnostic change anything in our Microsoft 365 or Google account?",
+      "a": "No. The access is read-only by design. Any change comes later, agreed in writing and preferably done by you or your IT provider."
+    },
+    {
+      "q": "What is Certificate Transparency and why look at it in a security diagnostic?",
+      "a": "It is a set of public logs of every TLS certificate issued. Searching it shows subdomains you may have forgotten, such as old test sites that are still online."
+    },
+    {
+      "q": "What is the CISA KEV catalog and how is it used in the diagnostic?",
+      "a": "It is the US government's public list of vulnerabilities known to be exploited in real attacks. Software visible on your public sites is checked against it."
+    },
+    {
+      "q": "What are browser protections in a website security check?",
+      "a": "Security headers and settings that tell browsers how to protect visitors, for example forcing HTTPS. The passive scan reports which ones your public sites send."
+    },
+    {
+      "q": "Does the security diagnostic include a penetration test?",
+      "a": "No. The external part is passive, reading public information only. Active scanning, port scanning and penetration testing are not included."
+    },
+    {
+      "q": "Will the security diagnostic scan our network or our employees' laptops?",
+      "a": "No. It looks at public records of your domain and at your cloud email tenant in read-only mode, plus the interview. No devices or networks are scanned."
+    },
+    {
+      "q": "Who takes part in the 45-minute security interview?",
+      "a": "One contact person who knows how the firm works: usually the owner, office manager or IT contact. They answer the ten check questions plus backups, payments and staff changes."
+    },
+    {
+      "q": "What questions about backups come up in the security diagnostic?",
+      "a": "Mainly whether a backup has ever been restored, because a backup nobody has tested is a hope, not a plan."
+    },
+    {
+      "q": "Why does a security diagnostic ask how we verify payments?",
+      "a": "Because changing bank details by fake email is a common way small firms lose money. The question is whether changes are confirmed by phone with a known number."
+    },
+    {
+      "q": "Why ask about joiners and leavers in a security assessment?",
+      "a": "Accounts of people who left often stay active. Knowing how accounts are created and closed shows if old access could still be used."
+    },
+    {
+      "q": "Can the diagnostic help with our cyber insurance questionnaire?",
+      "a": "If you have one, it is reviewed during the interview, and the report shows which controls are in place. Help with the questionnaire is part of the Standard and Complete retainers."
+    },
+    {
+      "q": "What does the traffic light in the security diagnostic report mean?",
+      "a": "Each control gets a color: green when it is in place, amber when it is partial and red when it is missing, so you can see the gaps at a glance."
+    },
+    {
+      "q": "Why does the diagnostic report list only the first 5 fixes?",
+      "a": "Because a short list gets done. The five fixes that reduce the most risk come first, each with who should do it and how long it takes."
+    },
+    {
+      "q": "Is the security diagnostic report written for non-technical owners?",
+      "a": "Yes. It is in plain language, in English or Spanish, so the owner can decide without a translator for technical terms."
+    },
+    {
+      "q": "What happens on the 30-minute call after the security diagnostic?",
+      "a": "We go through the report together: what the colors mean, the first five fixes, who does them and whether a monthly plan makes sense."
+    },
+    {
+      "q": "Can our IT provider or MSP do the fixes from the diagnostic?",
+      "a": "Yes. The report says who should do each fix, and your IT provider can carry it out with or without a monthly retainer."
+    },
+    {
+      "q": "Will the diagnostic tell me which monthly security plan to buy?",
+      "a": "It says which plan fits, if any. Some firms only need the five fixes and no retainer."
+    },
+    {
+      "q": "Do I have to sign up for the monthly retainer after the diagnostic?",
+      "a": "No. The plan is yours to carry out with or without a retainer."
+    },
+    {
+      "q": "How is the US$400 credit applied if we start the retainer later?",
+      "a": "If a monthly plan starts within 30 days of the report, the US$400 is credited to the first month."
+    },
+    {
+      "q": "How long until we get the security diagnostic report?",
+      "a": "Within 10 business days from when the access arrives. The whole process usually takes about two weeks."
+    },
+    {
+      "q": "How do I pay for the security entry diagnostic?",
+      "a": "By card through Creem, which is the merchant of record and handles tax and invoices. Payment is up front."
+    },
+    {
+      "q": "What happens to screenshots and exports from our accounts after the diagnostic?",
+      "a": "They are stored encrypted outside public repositories and deleted 30 days after the report is delivered."
+    },
+    {
+      "q": "Can we do the security diagnostic if we already had a security incident?",
+      "a": "The diagnostic does not cover response to an incident in progress. If something is happening now, call your insurer's incident line first."
+    },
+    {
+      "q": "Does the diagnostic check our website code for vulnerabilities?",
+      "a": "No. Code review is not included. Only software visible from outside is checked against known exploited vulnerabilities."
+    },
+    {
+      "q": "Is the security diagnostic useful if we already have an IT provider?",
+      "a": "Yes. It gives the owner an independent, plain-language view of the controls and a short list your IT provider can work from."
+    },
+    {
+      "q": "Is this security diagnostic the same as a compliance audit like SOC 2 or HIPAA?",
+      "a": "No. It is a practical review of basic controls for small firms, not a compliance audit, and it is not legal advice."
+    },
+    {
+      "q": "What is legacy authentication in Microsoft 365 and why is it a risk?",
+      "a": "Older sign-in methods that do not support MFA. If they stay on, an attacker with a stolen password can log in without the second factor."
+    },
+    {
+      "q": "Why do external forwarding rules matter in a mailbox security review?",
+      "a": "An attacker who gets into a mailbox often adds a rule that silently forwards email outside. Finding those rules is a quick sign of compromise."
+    },
+    {
+      "q": "Why check how many admins a Microsoft 365 or Google account has?",
+      "a": "Every admin account is a high-value target. Fewer admins, each with MFA and a separate admin login, means less damage if one password leaks."
+    },
+    {
+      "q": "What does the audit log tell you in a Microsoft 365 or Google review?",
+      "a": "It records sign-ins and changes. If it is off, nobody can find out later what happened after an incident."
+    },
+    {
+      "q": "What is SPF, DKIM and DMARC doing in a security diagnostic?",
+      "a": "They show whether someone can send email pretending to be your domain. Fixing that is often one of the first five fixes, and DMARC is managed in every retainer plan."
+    },
+    {
+      "q": "What is the difference between the free 2-minute check and the paid diagnostic?",
+      "a": "The free check is ten self-answered questions in your browser. The diagnostic verifies those answers against your real domain and accounts and gives you a written plan."
+    },
+    {
+      "q": "Do we need to prepare documents before the security diagnostic?",
+      "a": "Only the written authorization and the read-only account. If you have an insurance questionnaire or backup reports, have them handy for the interview."
+    },
+    {
+      "q": "Can the security diagnostic be done fully remotely?",
+      "a": "Yes. Everything is remote: passive checks, read-only access and a video call interview, from the Dominican Republic (UTC-4)."
+    },
+    {
+      "q": "Can the whole security diagnostic be done in Spanish?",
+      "a": "Yes. The interview and report can be in Spanish, and the report can also come in English for your insurer or partners."
+    },
+    {
+      "q": "Is the entry diagnostic only for new clients?",
+      "a": "It is the starting point for anyone new: the retainer is not sold to strangers because it needs access and trust."
+    },
+    {
+      "q": "What if our firm has more than 50 people?",
+      "a": "The plans are designed for 5 to 50 people. For a larger firm, book a 15-minute call to talk about scope first."
+    },
+    {
+      "q": "What if the diagnostic finds nothing serious?",
+      "a": "Then the report says so, with green lights and fewer fixes, and you know where you stand. No fixes are invented to sell a plan."
+    },
+    {
+      "q": "Does the security diagnostic look at our subdomains and old websites?",
+      "a": "Yes. Subdomains found in public certificate logs and dangling DNS records are part of the passive external check."
+    },
+    {
+      "q": "Can you sign an NDA before the security diagnostic?",
+      "a": "Confidentiality is part of the contract template. If your firm needs its own NDA, send it before the work starts."
+    },
+    {
+      "q": "How do I share the read-only account details with you safely?",
+      "a": "Never by plain email. The account is named, protected with MFA and set up by your admin; access details are agreed on the call."
+    },
+    {
+      "q": "Can the diagnostic cover more than one domain?",
+      "a": "Yes, list every domain in the written authorization so the passive check includes them."
+    },
+    {
+      "q": "What happens if we don't fix anything after the diagnostic?",
+      "a": "The risks stay where they were. The report is yours to use whenever you are ready, and the credit toward a retainer lasts 30 days."
+    },
+    {
+      "q": "Will the diagnostic help us explain security to our partners or board?",
+      "a": "Yes. A one-color-per-control report in plain language is designed to be read by owners and partners, not only by IT."
+    },
+    {
+      "q": "How do I book a call before buying the security diagnostic?",
+      "a": "Use the 15-minute booking link on this page or write to jeremy@jeiperdservices.com."
+    }
+  ],
+  "/es/diagnostico-seguridad/": [
+    {
+      "q": "¿Cuánto cuesta una evaluación de ciberseguridad puntual para una pyme de 5 a 50 empleados?",
+      "a": "El diagnóstico de entrada cuesta US$400 fijos, pagados por adelantado a través de Creem. El precio no cambia según los hallazgos."
+    },
+    {
+      "q": "¿Qué revisa una auditoría de seguridad de Microsoft 365 en solo lectura?",
+      "a": "MFA por usuario, quién tiene permisos de administrador, reglas de reenvío externo, autenticación heredada, uso compartido y si el registro de auditoría está activo."
+    },
+    {
+      "q": "¿Qué roles de Microsoft 365 necesita para el diagnóstico de seguridad?",
+      "a": "Una cuenta nominal con MFA y los roles Lector global y Lector de seguridad. Ambos son de solo lectura, así que no permiten cambiar nada."
+    },
+    {
+      "q": "¿Qué acceso necesita en Google Workspace para el diagnóstico de seguridad?",
+      "a": "Una cuenta nominal con MFA y un rol de solo lectura, suficiente para ver usuarios, estado de MFA, administradores, reenvíos y uso compartido."
+    },
+    {
+      "q": "¿Por qué el diagnóstico de seguridad necesita autorización escrita?",
+      "a": "Porque revisar dominios y cuentas ajenos sin permiso no es aceptable. La autorización detalla los dominios, el tenant, las cuentas y las fechas."
+    },
+    {
+      "q": "¿El diagnóstico puede cambiar algo en nuestra cuenta de Microsoft 365 o Google?",
+      "a": "No. El acceso es de solo lectura. Cualquier cambio viene después, acordado por escrito y mejor hecho por usted o su proveedor de TI."
+    },
+    {
+      "q": "¿Qué es Certificate Transparency y por qué se mira en un diagnóstico de seguridad?",
+      "a": "Son registros públicos de todo lo que se emite para activar HTTPS en un dominio. Buscar ahí muestra subdominios olvidados, como sitios de prueba antiguos que siguen en línea."
+    },
+    {
+      "q": "¿Qué es el catálogo KEV de CISA y cómo se usa en el diagnóstico?",
+      "a": "Es la lista pública del gobierno de EE. UU. de vulnerabilidades que se sabe que se explotan en ataques. El software visible en sus sitios públicos se cruza con ella."
+    },
+    {
+      "q": "¿Qué son las protecciones del navegador en una revisión de seguridad web?",
+      "a": "Cabeceras y ajustes que indican al navegador cómo proteger al visitante, por ejemplo forzar HTTPS. El escaneo pasivo informa cuáles envían sus sitios públicos."
+    },
+    {
+      "q": "¿El diagnóstico de seguridad incluye una prueba de penetración?",
+      "a": "No. La parte externa es pasiva y solo lee información pública. No incluye escaneo activo, de puertos ni pruebas de penetración."
+    },
+    {
+      "q": "¿El diagnóstico escanea nuestra red o los portátiles del personal?",
+      "a": "No. Mira los registros públicos de su dominio y su correo en la nube en solo lectura, más la entrevista. No se escanean equipos ni redes."
+    },
+    {
+      "q": "¿Quién participa en la entrevista de seguridad de 45 minutos?",
+      "a": "Una persona de contacto que conozca cómo funciona la firma: normalmente el dueño, quien lleva la oficina o el contacto de TI."
+    },
+    {
+      "q": "¿Qué preguntas sobre copias de seguridad hace el diagnóstico?",
+      "a": "Sobre todo si alguna vez se restauró una copia, porque una copia que nadie ha probado es una esperanza, no un plan."
+    },
+    {
+      "q": "¿Por qué el diagnóstico pregunta cómo verificamos los pagos?",
+      "a": "Porque cambiar datos bancarios con un correo falso es una forma habitual de perder dinero en una pyme. Se pregunta si los cambios se confirman por teléfono a un número conocido."
+    },
+    {
+      "q": "¿Por qué preguntan por altas y bajas de personal en una evaluación de seguridad?",
+      "a": "Las cuentas de quien se fue suelen seguir activas. Saber cómo se crean y cierran muestra si un acceso antiguo aún podría usarse."
+    },
+    {
+      "q": "¿El diagnóstico ayuda con el cuestionario de nuestro seguro cibernético?",
+      "a": "Si lo tiene, se repasa en la entrevista y el informe muestra qué controles están implantados. La ayuda con el cuestionario forma parte de los planes Estándar y Completo."
+    },
+    {
+      "q": "¿Qué significa el semáforo del informe de diagnóstico de seguridad?",
+      "a": "Cada control lleva un color: verde si está implantado, ámbar si está a medias y rojo si falta, para ver los huecos de un vistazo."
+    },
+    {
+      "q": "¿Por qué el informe del diagnóstico da solo los 5 primeros arreglos?",
+      "a": "Porque una lista corta se cumple. Primero van los cinco que más riesgo quitan, cada uno con quién lo hace y cuánto tarda."
+    },
+    {
+      "q": "¿El informe del diagnóstico está escrito para dueños sin conocimientos técnicos?",
+      "a": "Sí. Está en lenguaje claro, en español o inglés, para que el dueño pueda decidir sin traductor de tecnicismos."
+    },
+    {
+      "q": "¿Qué pasa en la llamada de 30 minutos después del diagnóstico?",
+      "a": "Repasamos juntos el informe: qué significan los colores, los cinco primeros arreglos, quién los hace y si tiene sentido un plan mensual."
+    },
+    {
+      "q": "¿Nuestro proveedor de TI o MSP puede hacer los arreglos del diagnóstico?",
+      "a": "Sí. El informe dice quién debe hacer cada arreglo, y su proveedor de TI puede ejecutarlo con o sin plan mensual."
+    },
+    {
+      "q": "¿El diagnóstico me dice qué plan mensual de seguridad contratar?",
+      "a": "Dice qué plan encaja, si encaja alguno. Algunas firmas solo necesitan los cinco arreglos y ningún plan."
+    },
+    {
+      "q": "¿Tengo que contratar el plan mensual después del diagnóstico?",
+      "a": "No. El plan priorizado es suyo para ejecutarlo con o sin plan mensual."
+    },
+    {
+      "q": "¿Cómo se aplica el descuento de US$400 si empezamos el plan mensual más tarde?",
+      "a": "Si el plan mensual empieza en los 30 días siguientes al informe, los US$400 se descuentan del primer mes."
+    },
+    {
+      "q": "¿Cuánto tarda en llegar el informe del diagnóstico de seguridad?",
+      "a": "Hasta 10 días hábiles desde que llegan los accesos. Todo el proceso suele durar unas dos semanas."
+    },
+    {
+      "q": "¿Cómo pago el diagnóstico de seguridad de entrada?",
+      "a": "Con tarjeta a través de Creem, que es el comercio registrado y se ocupa de impuestos y facturas. Se paga por adelantado."
+    },
+    {
+      "q": "¿Qué pasa con las capturas y exportaciones de nuestras cuentas después del diagnóstico?",
+      "a": "Se guardan cifradas fuera de repositorios públicos y se borran 30 días después de entregar el informe."
+    },
+    {
+      "q": "¿Podemos hacer el diagnóstico si ya tuvimos un incidente de seguridad?",
+      "a": "El diagnóstico no cubre la respuesta a un incidente en curso. Si está pasando algo ahora, llame primero a la línea de incidentes de su aseguradora."
+    },
+    {
+      "q": "¿El diagnóstico revisa el código de nuestra web en busca de vulnerabilidades?",
+      "a": "No. La revisión de código no está incluida. Solo se cruza el software visible desde fuera con las vulnerabilidades explotadas conocidas."
+    },
+    {
+      "q": "¿Sirve el diagnóstico si ya tenemos un proveedor de TI?",
+      "a": "Sí. Da al dueño una visión independiente y en lenguaje claro de los controles, y una lista corta con la que su proveedor puede trabajar."
+    },
+    {
+      "q": "¿Este diagnóstico es lo mismo que una auditoría de cumplimiento como SOC 2 o HIPAA?",
+      "a": "No. Es una revisión práctica de controles básicos para firmas pequeñas, no una auditoría de cumplimiento, y no es asesoría legal."
+    },
+    {
+      "q": "¿Qué es la autenticación heredada de Microsoft 365 y por qué es un riesgo?",
+      "a": "Son métodos antiguos de inicio de sesión que no admiten MFA. Si siguen activos, quien robe una contraseña puede entrar sin el segundo factor."
+    },
+    {
+      "q": "¿Por qué importan las reglas de reenvío externo en una revisión de buzones?",
+      "a": "Quien entra en un buzón suele crear una regla que reenvía el correo afuera en silencio. Encontrar esas reglas es una señal rápida de compromiso."
+    },
+    {
+      "q": "¿Por qué revisar cuántos administradores tiene una cuenta de Microsoft 365 o Google?",
+      "a": "Cada cuenta de administrador es un objetivo valioso. Menos administradores, cada uno con MFA y un inicio de sesión aparte, significa menos daño si se filtra una contraseña."
+    },
+    {
+      "q": "¿Qué dice el registro de auditoría en una revisión de Microsoft 365 o Google?",
+      "a": "Registra inicios de sesión y cambios. Si está apagado, después de un incidente nadie puede saber qué pasó."
+    },
+    {
+      "q": "¿Qué pintan SPF, DKIM y DMARC en un diagnóstico de seguridad?",
+      "a": "Muestran si alguien puede enviar correo haciéndose pasar por su dominio. Corregirlo suele estar entre los cinco primeros arreglos, y DMARC se gestiona en todos los planes."
+    },
+    {
+      "q": "¿Qué diferencia hay entre el chequeo gratuito de 2 minutos y el diagnóstico de pago?",
+      "a": "El chequeo son diez preguntas que usted responde en su navegador. El diagnóstico comprueba esas respuestas con su dominio y sus cuentas reales y le da un plan escrito."
+    },
+    {
+      "q": "¿Hay que preparar documentos antes del diagnóstico de seguridad?",
+      "a": "Solo la autorización escrita y la cuenta de solo lectura. Si tiene el cuestionario del seguro o informes de copias, téngalos a mano para la entrevista."
+    },
+    {
+      "q": "¿El diagnóstico de seguridad se puede hacer totalmente en remoto?",
+      "a": "Sí. Todo es remoto: comprobaciones pasivas, acceso de solo lectura y entrevista por videollamada, desde República Dominicana (UTC-4)."
+    },
+    {
+      "q": "¿Se puede hacer todo el diagnóstico en español?",
+      "a": "Sí. La entrevista y el informe pueden ir en español, y el informe también en inglés para su aseguradora o socios."
+    },
+    {
+      "q": "¿El diagnóstico de entrada es solo para clientes nuevos?",
+      "a": "Es el punto de partida para cualquiera que empiece: el plan mensual no se vende a desconocidos porque necesita accesos y confianza."
+    },
+    {
+      "q": "¿Y si nuestra firma tiene más de 50 personas?",
+      "a": "Los planes están pensados para 5 a 50 personas. Para una firma mayor, reserve una llamada de 15 minutos y hablamos antes del alcance."
+    },
+    {
+      "q": "¿Qué pasa si el diagnóstico no encuentra nada grave?",
+      "a": "Entonces el informe lo dice, con luces verdes y menos arreglos, y usted sabe dónde está. No se inventan arreglos para vender un plan."
+    },
+    {
+      "q": "¿El diagnóstico revisa nuestros subdominios y webs antiguas?",
+      "a": "Sí. Los subdominios de los registros públicos de Certificate Transparency y los registros DNS colgados forman parte de la revisión externa pasiva."
+    },
+    {
+      "q": "¿Pueden firmar un NDA antes del diagnóstico de seguridad?",
+      "a": "La confidencialidad está en la plantilla del contrato. Si su firma necesita su propio NDA, envíelo antes de empezar."
+    },
+    {
+      "q": "¿Cómo comparto con seguridad los datos de la cuenta de solo lectura?",
+      "a": "Nunca por correo en texto plano. La cuenta es nominal, con MFA y la crea su administrador; el acceso se acuerda en la llamada."
+    },
+    {
+      "q": "¿El diagnóstico puede cubrir más de un dominio?",
+      "a": "Sí, ponga todos los dominios en la autorización escrita para que la revisión pasiva los incluya."
+    },
+    {
+      "q": "¿Qué pasa si no arreglamos nada después del diagnóstico?",
+      "a": "Los riesgos siguen donde estaban. El informe es suyo para usarlo cuando quiera, y el descuento en el plan mensual dura 30 días."
+    },
+    {
+      "q": "¿El diagnóstico nos ayuda a explicar la seguridad a los socios o a la junta?",
+      "a": "Sí. Un informe con un color por control y en lenguaje claro está pensado para dueños y socios, no solo para TI."
+    },
+    {
+      "q": "¿Cómo reservo una llamada antes de contratar el diagnóstico de seguridad?",
+      "a": "Use el enlace para agendar 15 minutos de esta página o escriba a jeremy@jeiperdservices.com."
+    }
   ]
 }

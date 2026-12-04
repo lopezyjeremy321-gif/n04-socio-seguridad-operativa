@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 from socio.datos import PREGUNTAS, evaluar  # noqa: E402
 TAGS = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa", "best-practice"]
-PAGINAS = ("/security-retainer/", "/es/socio-seguridad/")
+PAGINAS = ("/security-retainer/", "/es/socio-seguridad/", "/security-diagnostic/", "/es/diagnostico-seguridad/")
 # Un caso: MFA no, copias no sé, pagos no, el resto sí; 18 usuarios → riesgos mfa, copias, pagos; plan Estándar
 CASO = {"mfa": "no", "copias": "nose", "pagos": "no"}
 
@@ -31,6 +31,8 @@ class Q(SimpleHTTPRequestHandler):
 
 
 def responder(pg, usuarios=18):
+    if not pg.locator("#chequeo").count():   # páginas sin el chequeo (p. ej. /security-diagnostic/)
+        return
     for fs in pg.locator("fieldset").all():
         nombre = fs.locator("input").first.get_attribute("name")
         fs.locator(f'input[value="{CASO.get(nombre, "si")}"]').check()

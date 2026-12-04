@@ -1,18 +1,26 @@
 {
   "/security-retainer/": {
-    "title": "IT security retainer for small firms from US$500/mo",
-    "description": "Monthly IT security for 5–50 person US firms: MFA, tested backups, DMARC, Microsoft 365 or Google reviews and an incident plan, in English or Spanish."
+    "title": "IT security retainer for small firms | Jeiperd",
+    "description": "Monthly IT security for 5–50 person US firms: MFA, tested backups, DMARC, Microsoft 365 or Google reviews and an incident plan. Book a 15-min call."
   },
   "/es/socio-seguridad/": {
-    "title": "Seguridad informática mensual para pymes, desde US$500",
-    "description": "Seguridad informática con cuota fija para firmas de 5 a 50 personas en EE. UU.: MFA, copias, DMARC, revisión de Microsoft 365 y plan de incidentes."
+    "title": "Seguridad informática mensual para pymes | Jeiperd",
+    "description": "Seguridad informática con cuota fija para firmas de 5 a 50 personas en EE. UU.: MFA, copias, DMARC, Microsoft 365 y plan de incidentes. Agende 15 min."
   },
   "/": {
-    "title": "IT security retainer for small firms from US$500/mo",
-    "description": "Monthly IT security for 5–50 person US firms: MFA, tested backups, DMARC, Microsoft 365 or Google reviews and an incident plan, in English or Spanish."
+    "title": "IT security retainer for small firms | Jeiperd",
+    "description": "Monthly IT security for 5–50 person US firms: MFA, tested backups, DMARC, Microsoft 365 or Google reviews and an incident plan. Book a 15-min call."
   },
   "/es/": {
-    "title": "Seguridad informática mensual para pymes, desde US$500",
-    "description": "Seguridad informática con cuota fija para firmas de 5 a 50 personas en EE. UU.: MFA, copias, DMARC, revisión de Microsoft 365 y plan de incidentes."
+    "title": "Seguridad informática mensual para pymes | Jeiperd",
+    "description": "Seguridad informática con cuota fija para firmas de 5 a 50 personas en EE. UU.: MFA, copias, DMARC, Microsoft 365 y plan de incidentes. Agende 15 min."
+  },
+  "/security-diagnostic/": {
+    "title": "Security diagnostic for small firms, US$400 | Jeiperd",
+    "description": "Fixed-price, read-only security diagnostic: passive external scan, Microsoft 365 or Google review, interview and a prioritized plan. Book a call."
+  },
+  "/es/diagnostico-seguridad/": {
+    "title": "Diagnóstico de seguridad para pymes, US$400 | Jeiperd",
+    "description": "Diagnóstico de seguridad de precio fijo en solo lectura: escaneo externo pasivo, revisión de Microsoft 365 o Google, entrevista y plan. Agende una llamada."
   }
 }

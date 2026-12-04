@@ -1,10 +1,12 @@
-# IT security retainer for small firms from US$500/mo
+# IT security retainer for small firms
 
-> Monthly IT security for 5–50 person US firms: MFA, tested backups, DMARC, Microsoft 365 or Google reviews and an incident plan, in English or Spanish.
+> Monthly IT security for 5–50 person US firms: MFA, tested backups, DMARC, Microsoft 365 or Google reviews and an incident plan. Book a 15-min call.
 
 ## Pages
-- [IT security retainer for small firms from US$500/mo](https://n04-socio-seguridad-operativa.vercel.app/security-retainer/): Monthly IT security for 5–50 person US firms: MFA, tested backups, DMARC, Microsoft 365 or Google reviews and an incident plan, in English or Spanish.
-- [Seguridad informática mensual para pymes, desde US$500](https://n04-socio-seguridad-operativa.vercel.app/es/socio-seguridad/): Seguridad informática con cuota fija para firmas de 5 a 50 personas en EE. UU.: MFA, copias, DMARC, revisión de Microsoft 365 y plan de incidentes.
+- [IT security retainer for small firms | Jeiperd](https://n04-socio-seguridad-operativa.vercel.app/security-retainer/): Monthly IT security for 5–50 person US firms: MFA, tested backups, DMARC, Microsoft 365 or Google reviews and an incident plan. Book a 15-min call.
+- [Diagnóstico de seguridad para pymes, US$400 | Jeiperd](https://n04-socio-seguridad-operativa.vercel.app/es/diagnostico-seguridad/): Diagnóstico de seguridad de precio fijo en solo lectura: escaneo externo pasivo, revisión de Microsoft 365 o Google, entrevista y plan. Agende una llamada.
+- [Seguridad informática mensual para pymes | Jeiperd](https://n04-socio-seguridad-operativa.vercel.app/es/socio-seguridad/): Seguridad informática con cuota fija para firmas de 5 a 50 personas en EE. UU.: MFA, copias, DMARC, Microsoft 365 y plan de incidentes. Agende 15 min.
+- [Security diagnostic for small firms, US$400 | Jeiperd](https://n04-socio-seguridad-operativa.vercel.app/security-diagnostic/): Fixed-price, read-only security diagnostic: passive external scan, Microsoft 365 or Google review, interview and a prioritized plan. Book a call.
 
 ## About
 - Built and operated by Jeiperd Solutions (Jeremy López, Dominican Republic). All services and case studies: https://jeiperd-servicios.vercel.app/all-services/

@@ -30,15 +30,18 @@ a{color:var(--link)}h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight
 .anio .m{display:block;color:var(--hero-accent);text-transform:uppercase;margin-bottom:4px}.anio .e{color:var(--hero-text)}
 .cta{display:inline-block;background:var(--btn-bg);color:var(--btn-text);font-weight:700;text-decoration:none;padding:12px 18px;border-radius:8px;border:0;font-size:1rem;cursor:pointer;font-family:inherit}
 .hallmark .cta{color:var(--btn-text)}.cta.sec,.hallmark .cta.sec{background:transparent;color:inherit;border:1px solid currentColor}.hallmark .cta.sec{color:var(--hero-text)}
-.aviso{border-left:4px solid var(--accent);background:var(--surface);padding:10px 14px;max-width:70ch}
+.aviso{border:1px solid var(--accent);border-radius:var(--radius);background:var(--surface);padding:10px 14px;max-width:70ch}
 .chequeo{display:grid;gap:10px;max-width:760px}fieldset{border:1px solid var(--line);border-radius:10px;background:var(--surface);padding:10px 14px;margin:0}legend{font-weight:700;padding:0 4px}
 .opc{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:4px}.opc label{display:flex;align-items:center;gap:6px}
 input[type=radio]{width:20px;height:20px;accent-color:var(--accent)}
 input[type=number]{font:inherit;color:var(--text);background:var(--surface);border:1px solid var(--muted);border-radius:8px;padding:8px 10px;width:8em}
 .usuarios{font-weight:700;margin-top:6px}.chequeo .cta{justify-self:start}
-.chequeo-out{margin-top:18px;max-width:760px}.chequeo-out:not(:empty){background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:var(--radius);padding:14px 18px}
+.chequeo-out{margin-top:18px;max-width:760px}.chequeo-out:not(:empty){background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px 18px}
 .planes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}.plan{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
 .plan .precio{margin:0 0 8px;color:var(--muted)}.plan .precio b{font:400 2rem "Young Serif",serif;color:var(--text)}.plan ul{padding-left:20px;margin:0}
 .no{list-style:none;padding:0}.no li{padding-left:28px;position:relative;margin:8px 0;max-width:75ch}.no li::before{content:"✕";position:absolute;left:4px;color:var(--danger);font-weight:700}
 details{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:10px 14px;margin:8px 0}summary{cursor:pointer;font-weight:700}
 .note li{margin-bottom:6px}footer{padding:28px 16px 40px;color:var(--muted);border-top:1px solid var(--line)}
+.creem-pagos{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+/* Una sola llamada principal por página: los enlaces de pago de Creem van con menos peso visual */
+.creem-pagos .cta{background:transparent;color:var(--link);border:1px solid currentColor}
