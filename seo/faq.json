@@ -1,0 +1,18 @@
+{
+  "/": [
+    {"q": "How much does a monthly IT security retainer cost for a 10-person office?", "a": "The Essential plan is US$500 per month for up to 10 users. Standard is US$900 per month for up to 25 users, and Complete is US$1,500 per month for up to 50 users."},
+    {"q": "How much does the entry security diagnostic cost and how long does it take?", "a": "US$400 at a fixed price, in about two weeks. It includes a passive external scan, a read-only Microsoft 365 or Google review, backup and payment-process questions, and a prioritized plan in plain language."},
+    {"q": "Is the US$400 security diagnostic credited if I then sign up for a monthly plan?", "a": "Yes. If you start a retainer within 30 days, the US$400 is credited to the first month."},
+    {"q": "What is included in the Essential security plan for a small firm?", "a": "Up to 10 users, a quarterly passive external scan, managed DMARC, a quarterly Microsoft 365 or Google review, a quarterly restore test and a monthly report. Questions are answered within 1 business day."},
+    {"q": "Does the small-business security retainer include 24/7 monitoring?", "a": "No. One person can't honestly offer 24/7 monitoring or on-call, so questions are answered within 1 business day."},
+    {"q": "Can I get security explained in Spanish but with English documents for my cyber insurer?", "a": "Yes. That is one of the cases the retainer is built for: security explained in Spanish, with English documents for the insurer. The Standard plan adds policies in both languages and help with the cyber-insurance questionnaire."}
+  ],
+  "/es/": [
+    {"q": "¿Cuánto cuesta al mes un servicio de seguridad informática para una oficina de 10 personas?", "a": "El plan Esencial cuesta US$500 al mes hasta 10 usuarios. Estándar cuesta US$900 al mes hasta 25 usuarios, y Completo, US$1.500 al mes hasta 50 usuarios."},
+    {"q": "¿Cuánto cuesta el diagnóstico de seguridad de entrada y cuánto tarda?", "a": "US$400 a precio fijo, en unas dos semanas. Incluye un escaneo externo pasivo, una revisión de Microsoft 365 o Google en solo lectura, preguntas sobre copias y pagos, y un plan priorizado en lenguaje claro."},
+    {"q": "¿Se descuentan los US$400 del diagnóstico si después contrato un plan mensual?", "a": "Sí. Si empieza un plan mensual en los 30 días siguientes, los US$400 se descuentan del primer mes."},
+    {"q": "¿Qué incluye el plan de seguridad Esencial para un negocio pequeño?", "a": "Hasta 10 usuarios, un escaneo externo pasivo trimestral, DMARC gestionado, una revisión trimestral de Microsoft 365 o Google, una prueba de restauración trimestral y un informe mensual. Las consultas se responden en 1 día hábil."},
+    {"q": "¿El servicio de seguridad para pymes incluye monitoreo 24/7?", "a": "No. Una persona no puede ofrecer con honestidad monitoreo ni guardia 24/7, así que las consultas se responden en 1 día hábil."},
+    {"q": "¿Puedo recibir la seguridad explicada en español y los documentos en inglés para mi aseguradora?", "a": "Sí. Es uno de los casos para los que está pensado el servicio: la seguridad explicada en español y los documentos en inglés para la aseguradora. El plan Estándar añade políticas en los dos idiomas y ayuda con el cuestionario del seguro cibernético."}
+  ]
+}
